@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymupdf
+chromadb
+sentence-transformers
+cerebras-cloud-sdk      
+python-dotenv
+langchain
+langchain-text-splitters
